@@ -16,4 +16,7 @@ public class Static_block {
     public static void main (String[] args) {
         // even though nothing is written in main block if you run the code you will see static block compiled message.
     }
+
+    // Final keyword in java is like const keyword in cpp 
+
 }
